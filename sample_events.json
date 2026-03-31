@@ -1,0 +1,32 @@
+{
+  "High risk - account takeover": {
+    "transaction_id": "TX12345",
+    "amount": 1850,
+    "country": "US",
+    "device_age_days": 1,
+    "ip_risk": "high",
+    "email_age_days": 2,
+    "failed_login_count_24h": 6,
+    "payment_method": "new_card"
+  },
+  "Medium risk - unusual behavior": {
+    "transaction_id": "TX22345",
+    "amount": 640,
+    "country": "CA",
+    "device_age_days": 9,
+    "ip_risk": "medium",
+    "email_age_days": 30,
+    "failed_login_count_24h": 3,
+    "payment_method": "new_card"
+  },
+  "Low risk - known user": {
+    "transaction_id": "TX32345",
+    "amount": 75,
+    "country": "CA",
+    "device_age_days": 180,
+    "ip_risk": "low",
+    "email_age_days": 400,
+    "failed_login_count_24h": 0,
+    "payment_method": "existing_card"
+  }
+}
